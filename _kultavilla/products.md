@@ -98,25 +98,19 @@ products:
   - "/uploads/Indigo%20kaarna%20Lier%20kujalla.jpg"
 - 
 - fi_text: |+
-    ### Shaalit, jättihuivit
-
-
-    **Jäkälä** 66 % Villaa - 33 % luomupuuvillaa (GOTS)
+    ### Shaalit, jättihuivit,  villapeitot
 
     Suomen lampaan villan luonnolliset sävyt. Käsin värjätyt uniikkikappalet.
 
   en_text: |+
-    ### Shawls, giant scarves
-
-
-    **Jäkälä** 66 % Wool - 33 % organic cotton (GOTS)
+    ### Shawls, giant scarves, throws
 
     Natural Finnsheep woollen colours. Hand dyed unique pieces (deep red, deep forest green)
 
   images_image:
   - "/uploads/KAARNA%20giant.jpg"
-  - "/uploads/Giant%20Scarf%20Luumu.jpg"
-  - "/uploads/IMG_2789.JPG"
+  - "/uploads/Pohjanpoika2-ddd865.jpg"
+  - "/uploads/Winter%20paksu1.jpg"
 - fi_text: |+
     ### Villapeitot, kevytpeitot
 
