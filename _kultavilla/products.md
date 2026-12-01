@@ -19,7 +19,7 @@ section_info:
 
     Villatuotteissa on orgaanista luonnollisuutta, niin kuin pitääkin! Ne ovat huolettomia ottaa mukaan ja käpertyä villan lämpöiseen syleilyyn.
 
-    Myynti: [kultavilla.com](https://www.kultavilla.com)
+    Kultavillan verkkokauppa: [Kultavillan verkkokauppa](https://www.kultavilla.com)
   en_text: |
     # Green and healthy textiles
 
@@ -81,15 +81,14 @@ images_image:
 products:
 - fi_text: |
     ### Kapea syys-/talvihuivi
-
-    * **Kaarna** 66% Villaa - 33% luomupuuvillaa (GOTS)
+    66% Villaa - 33% luomupuuvillaa (GOTS)
 
     * Luonnolliset sävyt
     * Luonnonvärjätty raita
   en_text: |
     ### Autumn scarves, winter scarves
 
-    * **Kaarna** 66% Wool - 33% organic cotton (GOTS)
+    66% Wool - 33% organic cotton (GOTS)
 
     * Natural wool colours
     * Natural dyed yarns
