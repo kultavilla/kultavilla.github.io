@@ -27,7 +27,7 @@ section_info:
 
     Driven by our love of natural wool and the passion for designing functional woven textiles we have created a collection of natural materials, Kultavilla woollens. Our textiles exhibit the nature's organic structures and soft colours. These are the functional woollens either for cold winter or for milder seasons. Travel blankets are light and easy to take with!
 
-    [SHOP IS HERE](https://www.kultavilla.com)
+    [SHOP HERE](https://www.kultavilla.com)
 section_wool:
   fi_text: "# Villaa, miksi!\n\nVilla on huippumateriaali! Se on lämmin, pehmeä, kevyt,
     paloturvallinen.. Villa on niin hieno luonnonkuitu, ettei mikään teknologia pysty
@@ -83,8 +83,8 @@ products:
   en_text: "### Autumn scarves, giantscarves\n"
   images_image:
   - "/uploads/Indigo%20kaarna%20Lier.jpg"
-  - "/uploads/Kuva3-e867d6.jpg"
   - "/uploads/KAARNA%20giant.jpg"
+  - "/uploads/Travel%20blankets.jpg"
 - 
 - fi_text: |+
     ### Shaalit, jättihuivit, villapeitot
@@ -98,8 +98,8 @@ products:
 
   images_image:
   - "/uploads/Pohjanpoika2-ddd865.jpg"
+  - "/uploads/Kuva3.jpg"
   - "/uploads/Winter%20paksu1.jpg"
-  - "/uploads/Travel%20blankets.jpg"
 washing:
   fi_text: "# Pesuohjeet\n\nVillan hoito koetaan yleensä vaikeaksi, mutta olemme hyvin
     eri mieltä. Villan luonnollinen vaha, lanoliini, päällystää villakuituja, mikä
