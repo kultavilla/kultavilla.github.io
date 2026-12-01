@@ -79,50 +79,27 @@ images_image:
 - "/uploads/vanamo5.jpg"
 - "/uploads/vanamo15.jpg"
 products:
-- fi_text: |
-    ### Kapeat huivit
-    66% Villaa - 33% luomupuuvillaa (GOTS)
-
-    * Luonnolliset sävyt
-    * Luonnonvärjätty raita
-  en_text: |
-    ### Autumn scarves, winter scarves
-
-    66% Wool - 33% organic cotton (GOTS)
-
-    * Natural wool colours
-    * Natural dyed yarns
+- fi_text: "### Kapeat huivit, jättihuivit\n\n"
+  en_text: "### Autumn scarves, giantscarves\n"
   images_image:
   - "/uploads/Indigo%20kaarna%20Lier.jpg"
-  - "/uploads/Nummella.jpg"
-  - "/uploads/Indigo%20kaarna%20Lier%20kujalla.jpg"
+  - "/uploads/Kuva3-e867d6.jpg"
+  - "/uploads/KAARNA%20giant.jpg"
 - 
 - fi_text: |+
-    ### Shaalit, jättihuivit,  villapeitot
+    ### Shaalit, jättihuivit, villapeitot
 
     Suomen lampaan villan luonnolliset sävyt. Käsin värjätyt uniikkikappalet.
 
   en_text: |+
-    ### Shawls, giant scarves, throws
+    ### Shawls, throws, blankets
 
     Natural Finnsheep woollen colours. Hand dyed unique pieces (deep red, deep forest green)
 
   images_image:
-  - "/uploads/KAARNA%20giant.jpg"
   - "/uploads/Pohjanpoika2-ddd865.jpg"
   - "/uploads/Winter%20paksu1.jpg"
-- fi_text: |+
-    ### Villapeitot, kevytpeitot
-
-      66% Villaa - 33% luomupuuvillaa (GOTS)
-
-
-  en_text: |+
-    ### Winter blankets, throws
-
-      66% Wool - 33% cotton (GOTS)
-
-
+  - "/uploads/Travel%20blankets.jpg"
 washing:
   fi_text: "# Pesuohjeet\n\nVillan hoito koetaan yleensä vaikeaksi, mutta olemme hyvin
     eri mieltä. Villan luonnollinen vaha, lanoliini, päällystää villakuituja, mikä
