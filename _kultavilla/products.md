@@ -80,7 +80,7 @@ images_image:
 - "/uploads/vanamo15.jpg"
 products:
 - fi_text: |
-    ### Kapea syys-/talvihuivi
+    ### Kapeat huivit
     66% Villaa - 33% luomupuuvillaa (GOTS)
 
     * Luonnolliset sävyt
@@ -96,23 +96,14 @@ products:
   - "/uploads/Indigo%20kaarna%20Lier.jpg"
   - "/uploads/Nummella.jpg"
   - "/uploads/Indigo%20kaarna%20Lier%20kujalla.jpg"
-  Key: 
-- fi_text: "### Neliöhuvit\n\n66 % Villaa - 33 % luomupuuvillaa (GOTS)\n\nMonikäyttöinen
-    neliöhuivi - sopii hartiahuiviksi tai kaulahuiviksi. Suomen lampaan villaa luonnon
-    väreissä. Koristeena väriraita luonnon värjättyä villaa. \n"
-  en_text: "### Scarf, square\n\n66 % Wool - 33 % organic cotton (GOTS)\n\nAn multipurpose
-    square scarf - use as a shawl or scarf. Finnsheep wool in natural colours. \n"
-  images_image:
-  - "/uploads/Neli%C3%B6huivi%20v%20harmaa_.jpg"
-  - "/uploads/Neli%C3%B6huivit_.jpg"
-  - "/uploads/Neli%C3%B6huivi%20v%C3%A4ri5_.jpg"
+- 
 - fi_text: |+
     ### Shaalit, jättihuivit
 
 
     **Jäkälä** 66 % Villaa - 33 % luomupuuvillaa (GOTS)
 
-    Suomen lampaan villan luonnolliset sävyt
+    Suomen lampaan villan luonnolliset sävyt. Käsin värjätyt uniikkikappalet.
 
   en_text: |+
     ### Shawls, giant scarves
@@ -120,106 +111,24 @@ products:
 
     **Jäkälä** 66 % Wool - 33 % organic cotton (GOTS)
 
-    Natural Finnsheep woollen colours
+    Natural Finnsheep woollen colours. Hand dyed unique pieces (deep red, deep forest green)
 
   images_image:
   - "/uploads/KAARNA%20giant.jpg"
-  - "/uploads/Giant%20LUMI.jpg"
-  - "/uploads/Giant%20LUMI2.jpg"
-- fi_text: "### Shaalit, jättihuivit\n\n66 % Villaa - 33 % luomupuuvillaa (GOTS)\n\nKäsin
-    värjätyt uniikkikappalet \n"
-  en_text: |
-    ### Shawls, giant scarves
-
-    66 % Wool - 33 % organic cotton (GOTS)
-
-    Hand dyed unique pieces (deep red, deep forest green)
-  images_image:
-  - "/uploads/Giant%20cochenille-769f2e.jpg"
-  - "/uploads/Giant%20Forest%20green.jpg"
-  - "/uploads/thumb_IMG_2706_2_1024.jpg"
+  - "/uploads/Giant%20Scarf%20Luumu.jpg"
+  - "/uploads/IMG_2789.JPG"
 - fi_text: |+
-    ### Talvipeitto
-
-    ** 80 % Villaa - 20 % luomupuuvillaa (GOTS)
-
-    Lämmin peitto suomen lampaan villan sävyissä. Viimeistely luonnonvärjätyllä villalla. Useissa villan sävyissä.
-
-  en_text: |+
-    ### Winter blanket
-
-    ** 80 % Wool - 20 % organic cotton (GOTS)
-
-    A warm blanket in natural Finnsheep wool tones. Finishing with natural dyed wool. In several wool tones.
-
-  images_image:
-  - "/uploads/Retkipeitto%20v%20harmaa_tuoli_3660.jpg"
-  - "/uploads/Retkipeitto%20valkea_3626.jpg"
-  - "/uploads/Retkipeitto%20Musta-vihre%C3%A4%203528.jpg"
-  - 
-- fi_text: |+
-    ### Villapeitto
+    ### Villapeitot, kevytpeitot
 
       66% Villaa - 33% luomupuuvillaa (GOTS)
 
-    Erittäin lämmin peitto, joka on pehmeä ihoa vasten. Pehmenee käytössä. Voi nyppyyntyä ahkerassa käytössä.
 
   en_text: |+
-    ### Winter blankets
+    ### Winter blankets, throws
 
       66% Wool - 33% cotton (GOTS)
 
-    Blend of extra soft and fluffy, natural dyed Finnsheep wool in colourful shades. In use this wool gets softer and softer. Unique pieces. Natural can be colourful!
 
-  images_image:
-  - "/uploads/ruska-1.jpg"
-  - "/uploads/ruska-2.jpg"
-  - "/uploads/ruska-3.jpg"
-- fi_text: |
-    ### Kevytpeitto
-
-    ** 70 % Villaa - 30 % luomupuuvillaa (GOTS)
-
-    Sopivasti kevyt peitto mukaan otettavaksi. Ihanasti ryppyinen! Suomen lampaan villaa luonnollisissa sävyissä.
-  en_text: |
-    ### Throws
-
-
-    ** 70 % Wool - 30 % organic cotton (GOTS)
-
-    Finnsheep wool in it's natural tones.
-  images_image:
-  - "/uploads/Travel%20blankets.jpg"
-- fi_text: |
-    ### Kevytpeitto lapsille
-
-
-    70 % Villaa - 30 % luomupuuvillaa (GOTS)
-
-    Kevytpeitto. Viimeistely luonnon värjätyllä villalla.
-  en_text: |
-    ### Junior blanket
-
-
-    70 % Wool - 30 % cotton (GOTS)
-
-    Finn sheep wool with natural dyed wool finishing.
-  images_image:
-  - "/uploads/Junior%20girl-2f618a.jpg"
-  - "/uploads/Junior%20Boy_3653.jpg"
-- fi_text: |
-    ### Unipeitto vauvalle
-
-
-    * **UNI** 66 % pehmyttä kampavillaa - 33 % luomupuuvillaa (GOTS)
-  en_text: |
-    ### Baby blanket
-
-    1010/3010
-
-    * **UNI** 66 % soft Finnsheep wool - 33 % cotton (GOTS)
-  images_image:
-  - "/uploads/dye-2.jpg"
 washing:
   fi_text: "# Pesuohjeet\n\nVillan hoito koetaan yleensä vaikeaksi, mutta olemme hyvin
     eri mieltä. Villan luonnollinen vaha, lanoliini, päällystää villakuituja, mikä
