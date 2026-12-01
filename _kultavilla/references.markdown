@@ -16,12 +16,15 @@ references:
       ja tunikat. Kankaiden materiaalit: paikallinen villa, eurooppalainen pellava,
       luomupuuvilla.   \n* [NAMED CLOTHING](https://www.namedclothing.com/)\nVaatetuskankaiden
       suunnittelu ja valmistus kaavamalleihin Luova-tunika ja Luova-mekko: kankaiden
-      myyntinimi 'Kulta- Herringbone' ja 'Hopea-Herringbone'.\n"
-    en_text: |-
+      myyntinimi 'Kulta- Herringbone' ja 'Hopea-Herringbone'.\n* [SUOMEN PERINNETEKSTIILIT](https://vuorelma.net/tuote-osasto/kankaat/hamekankaat/)\nKansallispukukankaiden
+      eli perinnekankaiden kudonta kansallispukuihin ja niiden osiin.\n"
+    en_text: |
       * [BY HINDERS](https://www.byhinders.com)
       Design and manufacturing fabrics for Unisex Fashion collection for BYHINDERS, a new Finnish Fashion brand. With craftsmanship and high quality materials like local wool and natural materials Designer Jonathan Ingberg aims to reflect systemic change on the Fashion industry.
       * [NAMED CLOTHING](https://www.namedclothing.com/)
       Design and manufacturing clothing fabrics for Luova dress and Luova tunic clothing patterns. Materials: french linen and GOTS- certified organic cotton
+      * [SUOMEN PERINNETEKSTIILIT](https://vuorelma.net/tuote-osasto/kankaat/hamekankaat/)
+      Manufacturing of fabrics for traditional folk costumes.
   images_image: 
 - title:
     fi: Kudotut kankaat kantoliinavälineiksi sekä lasten vaatetukseen
@@ -30,14 +33,14 @@ references:
     fi_text: |
       * [LIINALAPSI / WEAR A BABY](http://www.wearababy.com) Vanamo mallisto
         Tuotekehitys ja tuotanto. Materiaaleina luomupuuvilla (GOTS), merinovilla (konepestävä, mulesing-free), eurooppalainen pellava (Masters of Linen).
-      * [BEBERING / INKANTO](https://bebering.com) (Italia)
+      * [BEBERING / INKANTO] (Italia)
         Suunnittelu ja tuotanto: Inkanto kantoliinakankaat
       * [AGTUVI / KIVAT](https://www.kivatshop.fi/) (Finland)
          Kudottujen luomupuuvilla-kankaiden valmistus KIVAT lasten ulkoiluvaate-mallistoon
     en_text: |
       * [LIINALAPSI / WEAR A BABY](http://www.wearababy.com) (Finland) Vanamo collection
         Product development and production of several styles. Materials: organic cotton (GOTS), merino wool (machine washable, mulesing-free), European linen (Masters of Linen).
-      * [BEBERING / INKANTO](https://bebering.com) (Italy)
+      * [BEBERING / INKANTO] (Italy)
         Design and production of textiles for Inkanto baby wraps
       * [AGTUVI / KIVAT](https://www.kivatshop.fi/) (Finland)
         Production of organic cotton fabrics for KIVAT children clothing brand
@@ -52,27 +55,31 @@ references:
     fi: Kudotut kankaat sisustuotteita varten interiors
     en: Fabric collection for home deco and interiors
   description:
-    fi_text: |-
-      * [IIIIK INTO by Liina Blom](https://www.intocdc.com/) (Finland)
+    fi_text: |
+      * [BILLNÄS GÅRD](https://billnasgard.fi/discover) (Finland)
+        Verhoilukankaiden (pellava-villakankaita) sekä sisustustuotteiden valmistus (kotimainen villa).
+      * [TIKAU](https://tikau.com/collections/all) (Finland) Tuotekehitys ja valmistus, tuotteet Tikaun BÄÄ mallistoon kotimaiseta villasta:  Kevytpeitot, huivit, tyynynpäälliset.
+      * [IIIIK INTO by Liina Blom](https://www.iiiikinto.com/) (Finland)
         Proto- ja pilot-mallien valmistus: verhokankaat Vesi ja Vauhti osaksi IIIIK INTO brändin tekstiilimallistoa. Palkinnot/IIIIK mallisto: MoOD Belgium/ Blue Drop Award 2016.
-      * [VANAMO DECO](http://vanamodeco.com/) (Finland) Vanamo Deco mallisto
-        Tuotekehitys ja tuotanto Vanamo tekstiilimallistoon.
-    en_text: |
-      * [IIIIK INTO by Liina Blom](https://www.intocdc.com/) (Finland)
+    en_text: |+
+      * [BILLNÄS GÅRD](https://billnasgard.fi/discover) (Finland)
+      Fabrics for upholstery and interiors. European linen, wool and local wool.
+      * [TIKAU](https://tikau.com/collections/all) (Finland) Throws and cushion covers for the BÄÄ collection. Blend of finnish wool and organic cotton.
+      * [IIIIK INTO by Liina Blom](https://www.iiiikinto.com/) (Finland)
         Protos and pilot models: curtain fabrics Vesi and Vauhti for IIIIK INTO brand (IIIIK contract collection awarded by MoOD Belgium: Blue Drop Award 2016)
-      * [VANAMO DECO](http://vanamodeco.com/) (Finland) Vanamo Deco collection
-        Product development and production of textiles for Vanamo Deco collection
+
   images_image: 
 - title:
     fi: Entisöintiprojektit
     en: Renovation projects
   description:
-    fi_text: |
-      [The Parliament of Finland](https://www.eduskunta.fi/EN/tietoaeduskunnasta/peruskorjaus/Pages/default.aspx)
+    fi_text: |+
+      [The Parliament of Finland] (https://helinco.fi/fi/yhteison-identiteetti/suomen-eduskuntatalo-peruskorjaus)
       Naisten Keltainen Salonki ja Naisten Harmaa Salonki, kalusteiden entisöintityö v. 2016-2017.
       Sisustuskankaita entisöitäviin kalusteisiin Irma Kukkasjärven 70-luvulla suunnittelemien kankaiden pohjalta. Alkuperäiset kankaat suunnitellut 30-luvulla Maija Kansanen.
+
     en_text: |
-      [The Parliament of Finland](https://www.eduskunta.fi/EN/tietoaeduskunnasta/peruskorjaus/Pages/default.aspx)
+      [The Parliament of Finland](https://helinco.fi/fi/yhteison-identiteetti/suomen-eduskuntatalo-peruskorjaus)
       Interior textiles for a restoration project.
       Reconstruction of interior fabrics designed by Irma Kukkasjärvi (original fabrics by Maija Kansanen): farbics for the Yellow room and for the Grey Room (opening 2017)
 - title:
@@ -80,12 +87,12 @@ references:
     en: Research projects
   description:
     fi_text: |
-      * [KAICELL FIBERS](http://www.fi.kaicellfibers.fi/)
+      * [KAICELL FIBERS]
         Materiaalimallit uusilla selluloosapohjaisilla Arbron kuitulangoilla
       * [SPINNOVA](https://spinnova.fi/)
         Testaaminen ja materiaalimallit Spinnovan uusilla selluloosapohjaisilla langoilla, jotka on valmistettu innovatiivisella ja ympäristöystävällisellä Spinnovan pilot-vaiheen tuotantoprosessilla
     en_text: |
-      * [KAICELL FIBERS](http://www.fi.kaicellfibers.fi/) (Finland)
+      * [KAICELL FIBERS] (Finland)
         Material testing with innovative novel cellulose Arbron fiberyarns
       * [SPINNOVA](https://spinnova.fi/) (Finland)
         Supportive studies and material testing with Spinnova’s novel cellulose-based eco-friendly Spinnova fiberyarns
