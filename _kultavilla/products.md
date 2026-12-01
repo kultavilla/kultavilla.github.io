@@ -79,23 +79,15 @@ images_image:
 - "/uploads/vanamo5.jpg"
 - "/uploads/vanamo15.jpg"
 products:
-- fi_text: "### Kapeat huivit, jättihuivit\n\n"
-  en_text: "### Autumn scarves, giantscarves\n"
+- fi_text: "### Kapeat huivit, jättihuivit, matkapeitot\n\n"
+  en_text: "### Autumn scarves, giant scarves, throws\n"
   images_image:
   - "/uploads/Indigo%20kaarna%20Lier.jpg"
   - "/uploads/KAARNA%20giant.jpg"
   - "/uploads/Travel%20blankets.jpg"
 - 
-- fi_text: |+
-    ### Shaalit, jättihuivit, villapeitot
-
-    Suomen lampaan villan luonnolliset sävyt. Käsin värjätyt uniikkikappalet.
-
-  en_text: |+
-    ### Shawls, throws, blankets
-
-    Natural Finnsheep woollen colours. Hand dyed unique pieces (deep red, deep forest green)
-
+- fi_text: "### Shaalit, villapeitot, uniikit\n\n"
+  en_text: "### Shawls, blankets, uniques\n"
   images_image:
   - "/uploads/Pohjanpoika2-ddd865.jpg"
   - "/uploads/Kuva3.jpg"
