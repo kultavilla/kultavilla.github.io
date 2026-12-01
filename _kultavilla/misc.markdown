@@ -37,7 +37,7 @@ navigation:
     path: "/index-en"
   - text: Products
     path: "/products"
-weecos:
+Shop:
   fi: https://kultavilla.com/fi
   en: https://kultavilla.com/
 name: misc
