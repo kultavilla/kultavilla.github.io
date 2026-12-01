@@ -55,19 +55,19 @@ references:
     fi: Kudotut kankaat sisustuotteita varten interiors
     en: Fabric collection for home deco and interiors
   description:
-    fi_text: |
-      * [BILLNÄS GÅRD](https://billnasgard.fi/discover) (Finland)
-        Verhoilukankaiden (pellava-villakankaita) sekä sisustustuotteiden valmistus (kotimainen villa).
-      * [TIKAU](https://tikau.com/collections/all) (Finland) Tuotekehitys ja valmistus, tuotteet Tikaun BÄÄ mallistoon kotimaiseta villasta:  Kevytpeitot, huivit, tyynynpäälliset.
-      * [IIIIK INTO by Liina Blom](https://www.iiiikinto.com/) (Finland)
-        Proto- ja pilot-mallien valmistus: verhokankaat Vesi ja Vauhti osaksi IIIIK INTO brändin tekstiilimallistoa. Palkinnot/IIIIK mallisto: MoOD Belgium/ Blue Drop Award 2016.
-    en_text: |+
-      * [BILLNÄS GÅRD](https://billnasgard.fi/discover) (Finland)
-      Fabrics for upholstery and interiors. European linen, wool and local wool.
-      * [TIKAU](https://tikau.com/collections/all) (Finland) Throws and cushion covers for the BÄÄ collection. Blend of finnish wool and organic cotton.
-      * [IIIIK INTO by Liina Blom](https://www.iiiikinto.com/) (Finland)
-        Protos and pilot models: curtain fabrics Vesi and Vauhti for IIIIK INTO brand (IIIIK contract collection awarded by MoOD Belgium: Blue Drop Award 2016)
-
+    fi_text: "* [BILLNÄS GÅRD](https://billnasgard.fi/discover) \n  Verhoilukankaiden
+      (pellava-villakankaita) sekä sisustustuotteiden valmistus (kotimainen villa).\n*
+      [TIKAU](https://tikau.com/collections/all)  Tuotekehitys ja valmistus, tuotteet
+      Tikaun BÄÄ mallistoon kotimaiseta villasta:  Kevytpeitot, huivit, tyynynpäälliset.\n*
+      [IIIIK INTO by Liina Blom](https://www.iiiikinto.com/)\n  Proto- ja pilot-mallien
+      valmistus: verhokankaat Vesi ja Vauhti osaksi IIIIK INTO brändin tekstiilimallistoa.
+      Palkinnot/IIIIK mallisto: MoOD Belgium/ Blue Drop Award 2016.\n"
+    en_text: "* [BILLNÄS GÅRD](https://billnasgard.fi/discover) \nFabrics for upholstery
+      and interiors. European linen, wool and local wool.\n* [TIKAU](https://tikau.com/collections/all)
+      Throws and cushion covers for the BÄÄ collection. Blend of finnish wool and
+      organic cotton.\n* [IIIIK INTO by Liina Blom](https://www.iiiikinto.com/)\n
+      \ Protos and pilot models: curtain fabrics Vesi and Vauhti for IIIIK INTO brand
+      (IIIIK contract collection awarded by MoOD Belgium: Blue Drop Award 2016)\n\n"
   images_image: 
 - title:
     fi: Entisöintiprojektit
