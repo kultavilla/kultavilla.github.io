@@ -33,14 +33,14 @@ references:
     fi_text: |
       * [LIINALAPSI / WEAR A BABY](http://www.wearababy.com) Vanamo mallisto
         Tuotekehitys ja tuotanto. Materiaaleina luomupuuvilla (GOTS), merinovilla (konepestävä, mulesing-free), eurooppalainen pellava (Masters of Linen).
-      * [BEBERING / INKANTO] (Italia)
+      * BEBERING / INKANTO (Italia)
         Suunnittelu ja tuotanto: Inkanto kantoliinakankaat
       * [AGTUVI / KIVAT](https://www.kivatshop.fi/) (Finland)
          Kudottujen luomupuuvilla-kankaiden valmistus KIVAT lasten ulkoiluvaate-mallistoon
     en_text: |
       * [LIINALAPSI / WEAR A BABY](http://www.wearababy.com) (Finland) Vanamo collection
         Product development and production of several styles. Materials: organic cotton (GOTS), merino wool (machine washable, mulesing-free), European linen (Masters of Linen).
-      * [BEBERING / INKANTO] (Italy)
+      * BEBERING / INKANTO (Italy)
         Design and production of textiles for Inkanto baby wraps
       * [AGTUVI / KIVAT](https://www.kivatshop.fi/) (Finland)
         Production of organic cotton fabrics for KIVAT children clothing brand
@@ -73,9 +73,9 @@ references:
     fi: Entisöintiprojektit
     en: Renovation projects
   description:
-    fi_text: |+
-      [The Parliament of Finland] (https://helinco.fi/fi/yhteison-identiteetti/suomen-eduskuntatalo-peruskorjaus)
-      Naisten Keltainen Salonki ja Naisten Harmaa Salonki, kalusteiden entisöintityö v. 2016-2017.
+    fi_text: |2+
+
+      [EDUSKUNTATALO](https://helinco.fi/fi/yhteison-identiteetti/suomen-eduskuntatalo-peruskorjaus) Naisten Keltainen Salonki ja Naisten Harmaa Salonki, kalusteiden entisöintityö v. 2016-2017.
       Sisustuskankaita entisöitäviin kalusteisiin Irma Kukkasjärven 70-luvulla suunnittelemien kankaiden pohjalta. Alkuperäiset kankaat suunnitellut 30-luvulla Maija Kansanen.
 
     en_text: |
@@ -87,15 +87,15 @@ references:
     en: Research projects
   description:
     fi_text: |
-      * [KAICELL FIBERS]
-        Materiaalimallit uusilla selluloosapohjaisilla Arbron kuitulangoilla
       * [SPINNOVA](https://spinnova.fi/)
         Testaaminen ja materiaalimallit Spinnovan uusilla selluloosapohjaisilla langoilla, jotka on valmistettu innovatiivisella ja ympäristöystävällisellä Spinnovan pilot-vaiheen tuotantoprosessilla
+      * KAICELL FIBERS
+        Materiaalimallit uusilla selluloosapohjaisilla Arbron kuitulangoilla
     en_text: |
-      * [KAICELL FIBERS] (Finland)
-        Material testing with innovative novel cellulose Arbron fiberyarns
       * [SPINNOVA](https://spinnova.fi/) (Finland)
         Supportive studies and material testing with Spinnova’s novel cellulose-based eco-friendly Spinnova fiberyarns
+      * KAICELL FIBERS (Finland)
+        Material testing with innovative novel cellulose Arbron fiberyarns
 - title:
     fi: Työpajat opiskelijaryhmille
     en: Student workshops
