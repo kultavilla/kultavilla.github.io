@@ -103,17 +103,15 @@ references:
     fi_text: |
       Perehdytys teolliseen kudontaan tuotesuunnittelukurssilla. Opiskelijoiden kangasmallien sovitus koneelliseen valmistukseen ja kankaiden kutominen. Kankaiden käyttökohteet vaatetus ja sisustus.
 
-      * [Aalto-yliopisto](https://www.aalto.fi/en/study-options/fashion-and-textile-design-master-of-arts-art-and-design)
-      * [Metropolia](https://www.metropolia.fi/fi/opiskelu-metropoliassa/amk-tutkinnot/tekstiilisuunnittelu)
       * Jonathan Ingberg/ Uni of St. Martins, Lontoo. Villakankaiden suunnittelua ja valmistus: pienlammastilan tuottamaan villaan pohjautuvat vaatetuskankaat osana miesten vaatemallistoa (lopputyö 2017)
       * [AALTO UNIVERSITY](https://www.aalto.fi/fi/muotoilun-laitos)
-      * [METROPOLIA APPLIED SCIENCES](https://www.metropolia.fi/)
+      * [METROPOLIA APPLIED SCIENCES](https://www.metropolia.fi/fi/opiskelu-metropoliassa/amk-tutkinnot/tekstiilisuunnittelu)
     en_text: |
       Introduction to industrial scale weaving as a part of product development courses. Reviewing and altering student fabric designs to suit weaving machines. Weaving fabrics for clothing and interior uses for:
 
+      * Jonathan Ingberg/ Uni of St. Martins, London. Creation of woollen clothing fabrics included in Jonathan’s men fashion Graduate collection 2017
       * [AALTO UNIVERSITY](https://www.aalto.fi/en/study-options/fashion-and-textile-design-master-of-arts-art-and-design)
       * [METROPOLIA APPLIED SCIENCES](https://www.metropolia.fi/en/study-at-metropolia/degree-programmes-in-finnish/textile-design)
-      * Jonathan Ingberg/ Uni of St. Martins, London. Creation of woollen clothing fabrics included in Jonathan’s men fashion Graduate collection 2017
   images_image: 
 - title:
     fi: Muut projektit / Other projects
