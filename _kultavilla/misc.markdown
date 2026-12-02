@@ -32,11 +32,15 @@ navigation:
     path: "/"
   - text: Tuotteet
     path: "/tuotteet"
+  - text: Verkkokauppa
+    path: https://kultavilla.com/fi/
   en:
   - text: Services
     path: "/index-en"
   - text: Products
     path: "/products"
+  - text: Shop
+    path: https://kultavilla.com/
 Shop:
   fi: https://kultavilla.com/fi
   en: https://kultavilla.com/
