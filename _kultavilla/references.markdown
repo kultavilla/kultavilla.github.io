@@ -123,7 +123,7 @@ references:
       kertomaan Suomesta sekä edustamaan suomalaista elämäntyyliä  100 vuoden\nitsenäisyyden
       ajalta. Vanamo kantoliinasarja valittiin edustamaan Suomen itsenäisyyden\nvuotta
       2013. \n\nNäyttely ‘Life in Finland’ kiertää maailmanlaajuisesti vuosina\n2018-2020.
-      Voit tutustua näyttelyyn täällä: \\n[100 esinettä Suomesta](https://www.100objects.fi/suomi)\n"
+      Voit tutustua näyttelyyn täällä: \\[100 esinettä Suomesta](https://www.100objects.fi/suomi)\n"
     en_text: |
       In 2017 Finland was celebrating its 100th year of Independence. Design museum, Helsinki, collected 100 objects to represent finnish lifestyle in each year of independence. Vanamo baby wrap Vesi was selected to represent the year 2013 of Finnish Independency.
 
